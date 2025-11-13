@@ -1,0 +1,4 @@
+﻿  main.cpp
+C:\Users\EVON\Desktop\imgui\src\main.cpp(703,46): warning C4244: '=': 'LONG' - 'float' dönüşümü; veri kaybı olabilir
+C:\Users\EVON\Desktop\imgui\src\main.cpp(704,46): warning C4244: '=': 'LONG' - 'float' dönüşümü; veri kaybı olabilir
+  imgui.vcxproj -> C:\Users\EVON\Desktop\imgui\bin\Release\imgui.exe
